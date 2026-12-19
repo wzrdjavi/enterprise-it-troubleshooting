@@ -21,6 +21,10 @@ My incident records distinguish observations from hypotheses, identify the scope
 
 [Incident backlog](ROADMAP.md) · [Active Directory portfolio](https://github.com/wzrdjavi/active-directory-enterprise-lab) · [Network architecture portfolio](https://github.com/wzrdjavi/brewhouse-network)
 
+## Engineering documentation
+
+[Technical documentation standard](DOCUMENTATION-STANDARD.md) — investigation methodology, command provenance, engineering decisions and verification evidence.
+
 ## Author
 
 Javier Guevara
