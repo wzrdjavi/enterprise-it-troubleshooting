@@ -21,6 +21,10 @@ My incident records distinguish observations from hypotheses, identify the scope
 
 [Incident backlog](ROADMAP.md) · [Active Directory portfolio](https://github.com/wzrdjavi/active-directory-enterprise-lab) · [Network architecture portfolio](https://github.com/wzrdjavi/brewhouse-network)
 
+## Home server operations
+
+[Operations log and baseline worksheet](operations/README.md) covers planned Ubuntu maintenance, patching, disaster recovery, database restores, containers and SSH access reviews.
+
 ## Engineering documentation
 
 [Technical documentation standard](DOCUMENTATION-STANDARD.md) — investigation methodology, command provenance, engineering decisions and verification evidence.
